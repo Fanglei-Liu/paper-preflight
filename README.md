@@ -10,6 +10,7 @@ No LLM guessing, no false accusations.**
 [![CI](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/paper-preflight?label=PyPI&color=2f6fb0)](https://pypi.org/project/paper-preflight/)
 [![MIT license](docs/assets/badges/license.en.svg)](LICENSE)
+[![Zenodo DOI for paper-preflight](https://zenodo.org/badge/DOI/10.5281/zenodo.24868881.svg)](https://doi.org/10.5281/zenodo.24868881)
 [![paper-preflight MCP server on Glama](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight/badges/score.svg)](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight)
 
 [![Python 3.11 to 3.14](docs/assets/badges/python.en.svg)](pyproject.toml)

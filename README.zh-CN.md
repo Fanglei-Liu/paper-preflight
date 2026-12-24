@@ -8,6 +8,7 @@
 [![CI](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml)
 [![PyPI 版本](https://img.shields.io/pypi/v/paper-preflight?label=PyPI&color=2f6fb0)](https://pypi.org/project/paper-preflight/)
 [![MIT 许可证](docs/assets/badges/license.zh-CN.svg)](LICENSE)
+[![paper-preflight 项目的 Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24868881.svg)](https://doi.org/10.5281/zenodo.24868881)
 [![paper-preflight 在 Glama 上的 MCP 服务器评分](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight/badges/score.svg)](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight)
 
 [![Python 3.11 至 3.14](docs/assets/badges/python.zh-CN.svg)](pyproject.toml)
